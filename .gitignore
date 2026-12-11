@@ -1,0 +1,23 @@
+# Données et modèles générés
+data/
+artifacts/
+*.joblib
+*.pt
+*.pth
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+services:
+  lab:
+    build: .
+    ports:
+      - "8503:8501"
+    volumes:
+      - ./data:/workspace/data:ro
+      - ./artifacts:/workspace/artifacts
+    environment:
+      PYTHONPATH: /workspace
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: qwen2.5:3b
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-llm"]
+    volumes:
+      - ollama_models:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_models:

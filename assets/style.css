@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+html, body, [class*="css"], [data-testid="stApp"] {font-family:'DM Sans',sans-serif;}
+[data-testid="stApp"] {background:radial-gradient(circle at 75% -20%,#193947 0%,#101b2a 36%,#0b1420 85%);color:#eaf3f4;}
+[data-testid="stSidebar"] {background:#0b1521;border-right:1px solid #243b49;}
+.block-container {padding-top:2rem;max-width:1450px;}
+h1,h2,h3,.brand {font-family:'Space Grotesk',sans-serif!important;letter-spacing:-.035em;}
+h1 {font-size:clamp(2rem,4vw,3.8rem)!important;margin:0!important;}
+.brand {font-size:1.75rem;font-weight:700;color:#e9ffff;margin:1.2rem 0 .1rem;letter-spacing:.04em;}
+.brand span {color:#58dacc;}
+.eyebrow {color:#48d6c6;font-size:.73rem;font-weight:700;letter-spacing:.23em;margin:1.4rem 0 .4rem;}
+.metric {background:linear-gradient(145deg,#172b39,#142330);border:1px solid #294452;border-radius:16px;padding:22px;min-height:145px;margin:18px 0;box-shadow:0 12px 35px #06111b55;}
+.metric-label {font-size:.68rem;letter-spacing:.12em;color:#9eb6bd;font-weight:700;}
+.metric-value {font-family:'Space Grotesk';font-size:2rem;font-weight:700;color:#f4ffff;margin-top:8px;}
+.metric-note {font-size:.77rem;color:#91aaaF;}
+.empty {border:1px dashed #52717b;border-radius:16px;min-height:320px;display:grid;place-items:center;padding:35px;color:#95afb9;text-align:center;margin-top:20px;}
+[data-testid="stFileUploader"], [data-testid="stDataFrame"] {border-radius:14px;}
+button[data-baseweb="tab"] {font-weight:700;color:#a8c3cb;}
+button[data-baseweb="tab"][aria-selected="true"] {color:#49dac8;}
+[data-testid="stMetricValue"] {color:#5addcc;}
+@media(max-width:760px){.metric{min-height:115px;margin:5px 0}.block-container{padding-top:1rem}}

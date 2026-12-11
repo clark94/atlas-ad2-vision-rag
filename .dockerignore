@@ -1,0 +1,5 @@
+data/
+artifacts/
+.git/
+*.pyc
+__pycache__/
