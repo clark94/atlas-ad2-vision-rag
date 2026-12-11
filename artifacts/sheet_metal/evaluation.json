@@ -1,0 +1,699 @@
+{
+  "metrics": {
+    "images": 114,
+    "normal": 24,
+    "anomaly": 90,
+    "image_auroc": 0.5907407407407408,
+    "image_average_precision": 0.870786589823324,
+    "pixel_auroc": 0.7752206785778624,
+    "validation_good_count": 19,
+    "validation_good_p95_threshold": 2.7002059221267696,
+    "public_test_false_positive_rate_at_validation_p95": 0.0
+  },
+  "records": [
+    {
+      "path": "data/sheet_metal/test_public/good/000_overexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.613208293914795
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/000_regular.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4870567321777344
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/000_shift_1.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.607407808303833
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/000_shift_2.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.6955721378326416
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/000_shift_3.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4185593128204346
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/000_underexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.373239278793335
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_overexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.3977739810943604
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_regular.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.2862095832824707
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_shift_1.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4908721446990967
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_shift_2.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.5449469089508057
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_shift_3.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4305100440979004
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/001_underexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.2211859226226807
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_overexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.49263334274292
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_regular.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4494786262512207
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_shift_1.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.5423665046691895
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_shift_2.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.401820659637451
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_shift_3.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.3803563117980957
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/002_underexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.438164234161377
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_overexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.0962915420532227
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_regular.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.0788381099700928
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_shift_1.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.4234557151794434
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_shift_2.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.3524582386016846
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_shift_3.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.489004373550415
+    },
+    {
+      "path": "data/sheet_metal/test_public/good/003_underexposed.jpg",
+      "type": "good",
+      "label": 0,
+      "score": 2.112372636795044
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4379868507385254
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.322086811065674
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3983664512634277
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4978621006011963
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.344099760055542
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/000_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.2347469329833984
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.1608059406280518
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.2037510871887207
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.451012134552002
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5207955837249756
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4468820095062256
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/001_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.144178867340088
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.447007417678833
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4507410526275635
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.650143623352051
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.647167205810547
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.7283618450164795
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/002_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3626656532287598
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.131370782852173
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.12833309173584
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.31140398979187
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.383826971054077
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4380345344543457
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/003_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.174515962600708
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3926939964294434
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.644559383392334
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5688319206237793
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.428015947341919
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6392982006073
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/004_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6373753547668457
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.2024340629577637
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.149186611175537
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4653072357177734
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4725728034973145
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.447396755218506
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/005_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.0591561794281006
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.190595865249634
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.1589252948760986
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.56136417388916
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6605403423309326
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4438276290893555
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/006_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.112802743911743
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.1327433586120605
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.168032646179199
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4442896842956543
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4409427642822266
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3738174438476562
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/007_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.347484827041626
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.452185869216919
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3053176403045654
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.7258923053741455
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.715392589569092
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5913751125335693
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/008_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.193984270095825
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5854601860046387
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.471778392791748
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.599083185195923
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6684224605560303
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5460357666015625
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/009_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4905781745910645
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.2502286434173584
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.1823105812072754
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4295780658721924
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4870009422302246
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3090269565582275
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/010_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.1131110191345215
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6273834705352783
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.5731048583984375
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6439805030822754
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6442759037017822
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.591682195663452
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/011_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.4686172008514404
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.183197021484375
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.351595878601074
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.715250253677368
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6332316398620605
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.6768269538879395
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/012_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.3744890689849854
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.9732892513275146
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.9973020553588867
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.737903594970703
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.9401021003723145
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.711568593978882
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/013_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 3.030588388442993
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_overexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.8154194355010986
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_regular.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.76603627204895
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_shift_1.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 3.3014111518859863
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_shift_2.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 3.295830488204956
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_shift_3.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 3.316561460494995
+    },
+    {
+      "path": "data/sheet_metal/test_public/bad/014_underexposed.jpg",
+      "type": "bad",
+      "label": 1,
+      "score": 2.729111433029175
+    }
+  ]
+}

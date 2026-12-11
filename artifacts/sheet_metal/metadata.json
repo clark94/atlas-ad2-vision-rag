@@ -1,0 +1,8 @@
+{
+  "category": "sheet_metal",
+  "train_images": 137,
+  "memory_patches": 12000,
+  "seed": 42,
+  "method": "ImageNet ResNet18 frozen features + nearest patch neighbor",
+  "image_size": 256
+}
